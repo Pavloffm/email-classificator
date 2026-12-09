@@ -2,6 +2,8 @@
 
 Turn unread Gmail messages into a labeled to-do list: reply, read, skip, or flag as spam. Powered by a local LLM through Ollama.
 
+I built [Email Classifier](https://mykhailo-pavlov.vercel.app/en/projects/email-classificator) to make it easier to find messages that need my attention.
+
 | Without labels | With labels |
 | --- | --- |
 | ![Gmail without labels](docs/images/gmail_without_labels.png) | ![Gmail with labels](docs/images/gmail_with_labels.png) |
